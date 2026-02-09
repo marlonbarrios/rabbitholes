@@ -1,8 +1,7 @@
 # rabbitHoles: Recursive Pathways to the Edges of Material Knowing and Back
 
-<img width="1668" height="1162" alt="Screenshot 2026-02-09 at 12 05 34 PM" src="https://github.com/user-attachments/assets/c8a5931a-799b-4d7b-ae60-730ac48ddc7d" />
 
-**Concept and Writing:** Marlon Barrios Solano  
+<img src="https://github.com/user-attachments/assets/c8a5931a-799b-4d7b-ae60-730ac48ddc7d" width="1200">
 **Listen:** https://on.soundcloud.com/Sh82bBpaSF4tBSJjz4
 
 ---
