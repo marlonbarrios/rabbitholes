@@ -1,4 +1,4 @@
-# rabbitHoles: Recursive Pathways to the Edges of Material Knowing and Back
+# rabbitHoles: Recursive Pathways to the Edges of Material Knowing and Back | Specilative Podcast
 
 
 <img src="https://github.com/user-attachments/assets/c8a5931a-799b-4d7b-ae60-730ac48ddc7d" width="1200">
